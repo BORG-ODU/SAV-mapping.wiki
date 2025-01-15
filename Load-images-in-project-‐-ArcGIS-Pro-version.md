@@ -11,9 +11,12 @@
 ![image](https://github.com/user-attachments/assets/df795b54-9684-4dbd-b7f6-e1ef4f0cd095)
 
 4. When your image is open you will want to select the correct RGB bands for best visualization. For Planet 8 band images I recommend 
+
 Red = Band6 
+
 Green = Band4 
-Blue = Band2. 
+
+Blue = Band2.
 Right click on the band in the layer column on the left or right click on the image layer and select symbology.
 
 ![image](https://github.com/user-attachments/assets/e5ea048f-7a6f-4641-ac88-4d58bad7d522)

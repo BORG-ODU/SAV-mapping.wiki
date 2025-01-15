@@ -21,4 +21,19 @@ Zoom into your study area on the basemap.
 
 ![image](https://github.com/user-attachments/assets/3f9a7503-4c56-4887-a94c-b2b51c027edf)
 
+5. Selecting the view icon (eye icon) will display the images. Make sure that you deselect images so you can see the images underneath. Clicking on the blue box that indicates the number of scenes will show you which sensors collected images on that day and at what time. Often there will be more than one sensor pass per day.
+
+![image](https://github.com/user-attachments/assets/f7720877-60ed-46ba-b304-5131ddd0d979)
+
+6. In this example there were two sensor passes, one at 15:31 UTC and another at 14:56  Clicking on the down arrow will show you the individual tiles for that sensor that cover your AOI.
+
+![image](https://github.com/user-attachments/assets/315cc1e6-0e76-41c8-b466-c97419008dd4)
+
+7. To order click on the cart symbol,when you have added all tiles to your cart click on Order scenes.
+
+![image](https://github.com/user-attachments/assets/c9025359-7f54-4880-b3cc-95a1da99a5bf)
+
+
+
+
 

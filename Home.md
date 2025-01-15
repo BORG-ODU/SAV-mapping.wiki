@@ -9,7 +9,7 @@ Option A: Sign up for an Education and Research Account (5,000 km^2/month) at ht
 
 Option B: Longer term if you are funded by a US federal agency you can apply for access via CSDA, this gives you a larger allocation compared to the E&R account. You are allowed to have both this and an E&R account. https://www.earthdata.nasa.gov/esds/csda/commercial-datasets.
 
-2. Accessing ancillary files if needed
+2. Accessing ancillary files if needed, for example digital elevation.
 3. Preprocessing, including mosaicing tiles and compositing in additional layers
 4. Supervised classification
 5. Batch processing using python

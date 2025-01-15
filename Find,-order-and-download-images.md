@@ -1,7 +1,7 @@
 First you will need a Planet account
 1. Order images
 
-Go to https://www.planet.com/explorer/, you will need an account, apply
+Go to https://www.planet.com/explorer/, you will need an account.
 
 Zoom into your study area on the basemap.
 

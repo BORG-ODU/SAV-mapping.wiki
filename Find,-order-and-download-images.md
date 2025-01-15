@@ -17,4 +17,8 @@ Zoom into your study area on the basemap.
 
 ![image](https://github.com/user-attachments/assets/e37c0fa2-1d7b-47f3-ba67-de9b55df1dbf)
 
+4. I recommend that you save your search, you can select “No end date” and it will always show you the latest images. If you would like email notifications when new images are collected, click enable notifications.
+
+![image](https://github.com/user-attachments/assets/3f9a7503-4c56-4887-a94c-b2b51c027edf)
+
 

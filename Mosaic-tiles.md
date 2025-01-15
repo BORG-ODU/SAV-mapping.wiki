@@ -6,11 +6,11 @@
 
 20220411_145519_19_2464_3B_AnalyticMS_SR_harmonized.tif
 
-the first 8 characters are the date, the 4 digit number before _B is the satellite sensor ID, if files have the same date and the same sensor ID then they were collected from the same sensor on the same pass. The new name therefore would be.
+the first 8 characters are the date, the 4 digit number before _3B is the satellite sensor ID, if files have the same date and the same sensor ID then they were collected from the same sensor on the same pass. The new name therefore would be.
 
 20220411_2464_mosaic.tif
 
-Use the spatial reference from existing images (just choose one in the dropdown), make sure to enter the number of bands, it will be the same as your input tiles. Make sure to select the correct pixel type, you can check the original tiles by right clicking in them, selecting properties and source. Original Planet files are 16 bit unsigned. 
+Use the spatial reference from existing images (just choose one in the dropdown), make sure to enter the number of bands, it will be the same as your input tiles. Make sure to select the correct pixel type, you can check the original tiles by right clicking on them, selecting properties and source. Original Planet files are 16 bit unsigned. 
 
 A new raster will be made when you run this tool.
 

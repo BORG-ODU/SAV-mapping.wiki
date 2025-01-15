@@ -29,7 +29,7 @@ Zoom into your study area on the basemap.
 
 ![image](https://github.com/user-attachments/assets/315cc1e6-0e76-41c8-b466-c97419008dd4)
 
-7. To order click on the cart symbol,when you have added all tiles to your cart click on Order scenes.
+7. To order click on the cart symbol,when you have added all tiles to your cart click on "order scenes" button.
 
 ![image](https://github.com/user-attachments/assets/c9025359-7f54-4880-b3cc-95a1da99a5bf)
 

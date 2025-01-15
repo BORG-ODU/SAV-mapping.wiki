@@ -33,7 +33,24 @@ Zoom into your study area on the basemap.
 
 ![image](https://github.com/user-attachments/assets/c9025359-7f54-4880-b3cc-95a1da99a5bf)
 
+8. On the ordering page, select direct download and geoTIFF format
 
+![image](https://github.com/user-attachments/assets/48d08ea4-e3e0-4367-bfd1-2232d17e6337)
 
+9. Give your order a name, I normally use my site name and date, or month
+
+![image](https://github.com/user-attachments/assets/f01404ca-c41e-4a4a-9aee-b0d16203a947)
+
+10. You can select your preferred product. Always choose the surface reflectance (atmospherically corrected), I would also choose the highest number of bands, which is 8.
+
+![image](https://github.com/user-attachments/assets/142342ed-eaa2-46aa-8d24-c49e76dbe497)
+
+11. If you clip the tiles to your AOI, you will save on the total size of your order. Your choice on whether you want the harmonized files (https://assets.planet.com/docs/scene_level_normalization_of_planet_dove_imagery.pdf). Do not select composite this will mosaic together the tiles you ordered, it is better to do this yourself later.
+
+![image](https://github.com/user-attachments/assets/25e834c5-f9ce-4baa-9794-b65d5d186690)
+
+12. Once you hit order your order will appear in “My orders” found on left tool panel. You will receive an email when it is ready to download.
+
+![image](https://github.com/user-attachments/assets/b856838a-6b6a-40b5-a590-e783090f526b)
 
 

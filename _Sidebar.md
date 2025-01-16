@@ -1,3 +1,3 @@
 - [Home](Home)
-- [Getting started](Find, order and download images)
+- [ind, order and download images](Find, order and download images)
 - [FAQ](FAQ)

@@ -1,0 +1,1 @@
+Below are some examples of what emergent SAV may look like. Emergent is when the SAV canopy reaches the surface of the water, in these cases you can identify it by the much brighter reflectance in the red bands.

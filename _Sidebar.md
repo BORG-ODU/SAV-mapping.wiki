@@ -18,4 +18,4 @@
   - [b. Emergent SAV](https://github.com/BORG-ODU/SAV-mapping/wiki/Emergent-SAV)
   - [c. Unvegetated bottom](https://github.com/BORG-ODU/SAV-mapping/wiki/Unvegetated-sediment)
   - [d. Shallow Turbid](https://github.com/BORG-ODU/SAV-mapping/wiki/Unvegetated-sediment)
-  - [c. Suspended sediment](https://github.com/BORG-ODU/SAV-mapping/wiki/Unvegetated-sediment)
+  - [c. Suspended sediment](https://github.com/BORG-ODU/SAV-mapping/wiki/Suspended-sediment)

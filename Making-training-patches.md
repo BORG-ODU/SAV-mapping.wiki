@@ -10,7 +10,14 @@ Don't worry, once your first set of training patches is done, it doesn't take lo
 
 ![wiki21](https://github.com/user-attachments/assets/e36a25e4-27a4-4e7c-85cc-3c1eb287ac08)
 
-3. Select rectangle or polygon, move to your SAV and click to draw a shape that will be your first training patch.
+3. Select rectangle or polygon, move to your SAV and click to draw a shape that will be your first training patch. In this example it is a submergedSAV patch.
 
 ![wiki22](https://github.com/user-attachments/assets/993b0fbd-4c61-48c2-9e77-540957c9c5e1)
+
+4. Keep drawing your training patches, then select another class and draw patches for that. 
+
+5. DON'T FORGET TO SAVE YOUR PATCH FILE EVERY SO OFTEN.
+
+
+![wiki23](https://github.com/user-attachments/assets/531fb6d6-34e6-44d3-a233-40bee418e6df)
 

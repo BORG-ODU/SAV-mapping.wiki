@@ -31,3 +31,28 @@ Instructions are below for constructing your own schema
 
 ![wiki14](https://github.com/user-attachments/assets/d1d97005-0c9a-4dd0-8b8e-089b2340acfd)
 
+3. If you want to use an existing schema then click on Browse to existing schema and open the file.
+
+![wiki15](https://github.com/user-attachments/assets/aa1dfa05-daea-423e-9bc0-826c01be6eef)
+
+4. You will see the schema open with all the classes included.
+
+![wiki16](https://github.com/user-attachments/assets/be0e18d7-eb94-45d0-be8f-d753e8aba1af)
+
+5. If you want to make your own schema then click on create new schema
+
+![wiki17](https://github.com/user-attachments/assets/f89df42f-2da5-48be-bef9-9d349dbccbfe)
+
+6. The click on the green + sign, that will add a new class to your schema.
+
+![wiki18](https://github.com/user-attachments/assets/9f3e465a-9670-4e01-84a0-0bd678801bd8)
+
+7. Fill in name and a value that you want to give that class.
+
+![wiki19](https://github.com/user-attachments/assets/f5657147-37f3-49fd-bd47-740a35c1da11)
+
+8.If you want to add a subclass then make sure your class is highlighted before you click on the green + sign.
+
+![wiki20](https://github.com/user-attachments/assets/22441c63-6cb2-444c-bd12-e19a3febe4bb)
+
+9. Continue until you have finished your schema. DON'T FORGET TO SAVE IT!!

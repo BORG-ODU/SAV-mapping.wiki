@@ -13,3 +13,4 @@
 
 ## Supervised classification
 - [1. Make a schema](https://github.com/BORG-ODU/SAV-mapping/wiki/Making-a-schema)
+- [2. Make training patches](https://github.com/BORG-ODU/SAV-mapping/wiki/Making-training-patches)

@@ -1,5 +1,6 @@
 1. Decide on your classification schema, I am using the schema below. You can make your own, however, always make SAV subclass with values of 10 to 19, this is important in running the batch codes. You do not need to use all the classes on your schema, but having a master schema that you use instead of a new one for each site is useful for the future. I have several depths of SAV within some sites and they have different spectral characteristics, that is why I have three SAV subclasses. 
 This schema file can be found in the project folder if you would like to use it. 
+https://github.com/BORG-ODU/SAV-mapping/blob/main/MasterSchema_Hill_8_30_2024.ecs
 
 Instructions are below for constructing your own schema
 

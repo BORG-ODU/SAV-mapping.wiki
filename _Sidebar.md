@@ -9,3 +9,4 @@
 ## ArcGIS Pro instructions
 - [Loading images](https://github.com/BORG-ODU/SAV-mapping/wiki/Loading-images)
 - [Mosaic image tiles](https://github.com/BORG-ODU/SAV-mapping/wiki/Mosaic-tiles)
+- [Composite DEM with satellite images](https://github.com/BORG-ODU/SAV-mapping/wiki/Composite-DEM-into-your-image)

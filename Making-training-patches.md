@@ -8,6 +8,8 @@ Don't worry, once your first set of training patches is done, it doesn't take lo
 
 Do not make your training patches too big. It is better to have more smaller patches, than several very large patches. When the support vector machine model is training on the patches, it takes a subset of pixels from each patch to train the model and then tests it on the remaining pixels those patches. It iteratively changes the model until it gets a good testing result in those pixels. If you make large patches that have a lot of variation in them then your overall classification result may have more misclassifications. If you want to capture for example differences in darkness of seagrass meadows, make several small patches that each encompass one type of variation.
 
+You also do not need to use every class that is in your schema. I find it better to have all possible classes in my schema so that i can stick with one schema across all my projects.
+
 2.Select a class in your schema, select a shape (square, circle, polygon), draw on the map where you want your training patch to be. In this example i have zoomed in on a study site. You can see the SAV, it is in shallow water, and a dark green color, likewise unvegetated sand is also clearly visible as bright sediment.
 
 ![wiki21](https://github.com/user-attachments/assets/e36a25e4-27a4-4e7c-85cc-3c1eb287ac08)

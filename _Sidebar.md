@@ -4,7 +4,7 @@
 
 ## Ancillary files
 -[Getting a DEM](https://github.com/BORG-ODU/SAV-mapping/wiki/Ordering-and-downloading-digital-elevation-model)
--[Processing steps for DEM)(https://github.com/BORG-ODU/SAV-mapping/wiki/Converting-DEM)
+-[Processing steps for DEM](https://github.com/BORG-ODU/SAV-mapping/wiki/Converting-DEM)
 
 ## ArcGIS Pro instructions
 - [Loading images](https://github.com/BORG-ODU/SAV-mapping/wiki/Loading-images)

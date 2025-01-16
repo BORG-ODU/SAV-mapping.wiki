@@ -16,7 +16,7 @@ Don't worry, once your first set of training patches is done, it doesn't take lo
 
 4. Keep drawing your training patches, then select another class and draw patches for that. 
 
-5. DON'T FORGET TO SAVE YOUR PATCH FILE EVERY SO OFTEN.
+5. DON'T FORGET TO SAVE YOUR PATCH FILE EVERY SO OFTEN. I save my training patches with the same file name as the image, i.e 20220411_2464.shp, you will need to do this if you plan on using the python codes to batch process your images.
 
 
 ![wiki23](https://github.com/user-attachments/assets/531fb6d6-34e6-44d3-a233-40bee418e6df)

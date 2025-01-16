@@ -18,8 +18,16 @@ In the Environments tab, use the dropdown to select your satellite image in the 
 
 ![wiki11](https://github.com/user-attachments/assets/7c9ac8e0-8110-4912-8fc3-9cf8c7b28419)
 
-Now click on run. If you need to you can now convert from feet to meters, by using raster calculator and putting in the conversion between feet and meters.
+Now click on run. 
 
-4. In your analysis tab, select tools again and type in composite bands in the search bar. Select this tool.
+_If you need to you can now convert from feet to meters, by using raster calculator and putting in the conversion between feet and meters._
 
-![wiki6](https://github.com/user-attachments/assets/46964da6-c3ae-4baa-9d5a-ce5e255a602c)
+4. In the example below you can see that i have my mosaicked satellite image and my DEM that i have converted from feet to meters. We will now composite those two file together. In your analysis tab, select tools again and type in composite bands in the search bar. Select this tool.
+
+![wiki12](https://github.com/user-attachments/assets/0bcc68ce-4ac5-43f5-92bb-2f1f14777fb9)
+
+5. Select your satellite image as the first raster, and the DEM as the second. Make a name for your output and run the tool.
+
+![wiki13](https://github.com/user-attachments/assets/f8479c7c-6e3a-475a-a48e-3288d8be9cf7)
+
+

@@ -16,3 +16,4 @@
 - [2. Make training patches](https://github.com/BORG-ODU/SAV-mapping/wiki/Making-training-patches)
   - [a. Submerged SAV](https://github.com/BORG-ODU/SAV-mapping/wiki/Submerged-SAV)
   - [b. Emergent SAV](https://github.com/BORG-ODU/SAV-mapping/wiki/Emergent-SAV)
+  - [c. Unvegetated bottom](https://github.com/BORG-ODU/SAV-mapping/wiki/Emergent-SAV)

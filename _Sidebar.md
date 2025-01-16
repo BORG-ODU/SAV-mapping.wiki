@@ -7,9 +7,9 @@
 - [Processing steps for DEM](https://github.com/BORG-ODU/SAV-mapping/wiki/Converting-DEM)
 
 ## ArcGIS Pro instructions
-- [Loading images](https://github.com/BORG-ODU/SAV-mapping/wiki/Loading-images)
-- [Mosaic image tiles](https://github.com/BORG-ODU/SAV-mapping/wiki/Mosaic-tiles)
-- [Composite DEM with satellite images](https://github.com/BORG-ODU/SAV-mapping/wiki/Composite-DEM-into-your-image)
+- [1. Loading images](https://github.com/BORG-ODU/SAV-mapping/wiki/Loading-images)
+- [2. Mosaic image tiles](https://github.com/BORG-ODU/SAV-mapping/wiki/Mosaic-tiles)
+- [3. Composite DEM with satellite images](https://github.com/BORG-ODU/SAV-mapping/wiki/Composite-DEM-into-your-image)
 
 ## Supervised classification
 - [1. Make a schema](https://github.com/BORG-ODU/SAV-mapping/wiki/Making-a-schema)

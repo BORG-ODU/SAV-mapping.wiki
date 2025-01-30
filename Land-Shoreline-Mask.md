@@ -26,3 +26,13 @@ d. Output name is sitename_NAV88_poygon.shp
 e. Uncheck simplify polygons
 
 ![Screenshot 2025-01-29 101827](https://github.com/user-attachments/assets/cbd366ea-fb66-4c06-9214-afa319d65037)
+
+3. Save only land polygons from the new polygon file
+a. With your new polygon file highlighted in the drawing order (on the left), go to select by attributes.
+b. Set expression to where gridcode is equal to 2. This highlights all land polygons (they will be highlighted in blue)
+
+![Screenshot 2025-01-29 101734](https://github.com/user-attachments/assets/25c25355-4067-4ac6-9a83-2e536e404ec5)
+
+c. Now go to Data on the top ribbon and click on Export features, save this output as sitename_NAV88_polygon_land.shp
+
+![Screenshot 2025-01-29 101752](https://github.com/user-attachments/assets/1929e0f4-597a-4c41-8d83-a129c91116b2)

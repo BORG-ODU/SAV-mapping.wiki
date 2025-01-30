@@ -5,6 +5,7 @@
 ## Ancillary files
 - [Getting a DEM](https://github.com/BORG-ODU/SAV-mapping/wiki/Ordering-and-downloading-digital-elevation-model)
 - [Processing steps for DEM](https://github.com/BORG-ODU/SAV-mapping/wiki/Converting-DEM)
+- [Making a land and shoreline mask](https://github.com/BORG-ODU/SAV-mapping/wiki/Land-Shoreline-Mask)
 
 ## ArcGIS Pro instructions
 - [1. Loading images](https://github.com/BORG-ODU/SAV-mapping/wiki/Loading-images)

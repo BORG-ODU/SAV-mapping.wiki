@@ -6,7 +6,7 @@ This section details creating a land and shoreline buffer mask. At the end of th
 You will need the NAV88 vertical  datum NOAA DEM file that you downloaded in the previous section. 
 Load the DEM file that has been reprojected to WGS84, converted to meters.
 
-1. Reclassify.
+**1. Reclassify.**
 a. Search for the reclassify tool in geoprocessing tool search bar. 
 b. Select your NAV88 DEM file, 
 c. The reclass field is "VALUE", 
@@ -18,7 +18,7 @@ h. This has now produced a new raster file where all pixels with elevation above
 
 ![Screenshot 2025-01-29 101919](https://github.com/user-attachments/assets/9ca87081-4e3c-448d-bd3a-628693ca623c)
 
-2. Convert the raster from the previous step into a polygon.
+**2. Convert the raster from the previous step into a polygon.**
 a. Use raster to polygon tool.
 b. Input is the raster from the step above sitename_NAV88_reclass.tif,
 c. Field is VALUE
@@ -27,7 +27,7 @@ e. Uncheck simplify polygons
 
 ![Screenshot 2025-01-29 101827](https://github.com/user-attachments/assets/cbd366ea-fb66-4c06-9214-afa319d65037)
 
-3. Save only land polygons from the new polygon file
+3. **Save only land polygons from the new polygon file**
 a. With your new polygon file highlighted in the drawing order (on the left), go to select by attributes.
 b. Set expression to where gridcode is equal to 2. This highlights all land polygons (they will be highlighted in blue)
 
@@ -36,3 +36,10 @@ b. Set expression to where gridcode is equal to 2. This highlights all land poly
 c. Now go to Data on the top ribbon and click on Export features, save this output as sitename_NAV88_polygon_land.shp
 
 ![Screenshot 2025-01-29 101752](https://github.com/user-attachments/assets/1929e0f4-597a-4c41-8d83-a129c91116b2)
+
+4. Create a shoreline buffer along the new land polygons.
+a. In geoprocessing select buffer tool
+b. Input is your land_polygon file from above. 
+c. Add in distance from the polygon that you want the buffer to create. I am using 10 m, you can select whatever number works for your site. The shoreline buffer is there to exclude ~ 2- 3 pixels out from the shoreline. So this value will depend on the resolution of your imagery.
+d. Select full for your side type.
+**If you put in a negative number for your buffer then the buffer will be on the inside of your polygon instead of extending outwards. You may need to use this is you are working from a water mask instead of a land mask.**

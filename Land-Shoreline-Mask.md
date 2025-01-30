@@ -42,4 +42,16 @@ a. In geoprocessing select buffer tool
 b. Input is your land_polygon file from above. 
 c. Add in distance from the polygon that you want the buffer to create. I am using 10 m, you can select whatever number works for your site. The shoreline buffer is there to exclude ~ 2- 3 pixels out from the shoreline. So this value will depend on the resolution of your imagery.
 d. Select full for your side type.
+e. Save file as sitename_NAV88_polygon_land_buffer.shp
+
 **If you put in a negative number for your buffer then the buffer will be on the inside of your polygon instead of extending outwards. You may need to use this is you are working from a water mask instead of a land mask.**
+
+5. Last step is to convert this back to a raster file so that you can composite it with your images. You may not need this step, you can use this landmask/shoreline buffer by itself to extract pixels within the extent of the polygon once you have a classified image.
+a. Use the polygon to raster tool
+b. Input is your new buffered polygon file.
+c. value field is gridcode **that is important**
+d. Cell size, select one of your satellite images **this is important otherwise it will create large pixels**
+
+![Screenshot 2025-01-29 102024](https://github.com/user-attachments/assets/7237ffa2-25e9-47c1-a406-5e5d262c76bb)
+
+You now have raster file where the land and shoreline buffer are all equal to the value of 2. This file will be used later to remove land and the shoreline from the images before classification.

@@ -24,7 +24,7 @@ f. Click ok.
 
 g. Save the output raster as sitename_NAV88_reclass.tif
 
-h. This has now produced a new raster file where all pixels with elevation above 0 m are equal to 1 and elevation below that (i.e water) are equal to 1.
+h. This has now produced a new raster file where all pixels with elevation above 0 m are equal to 2 and elevation below that (i.e water) are equal to 1.
 
 ![Screenshot 2025-01-29 101919](https://github.com/user-attachments/assets/9ca87081-4e3c-448d-bd3a-628693ca623c)
 

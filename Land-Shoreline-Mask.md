@@ -24,3 +24,5 @@ b. Input is the raster from the step above sitename_NAV88_reclass.tif,
 c. Field is VALUE
 d. Output name is sitename_NAV88_poygon.shp
 e. Uncheck simplify polygons
+
+![Screenshot 2025-01-29 101827](https://github.com/user-attachments/assets/cbd366ea-fb66-4c06-9214-afa319d65037)

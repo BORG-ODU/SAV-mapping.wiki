@@ -1,4 +1,4 @@
-1. The DEM downloaded from NOAA will be in feet (not meters) and the spatial reference is different to that of the Planet satellite images.
+1. **The DEM downloaded from NOAA will be in feet (not meters) and the spatial reference is different to that of the Planet satellite images.**
 
 In order to use the DEM you will need to reproject and resample the DEM raster so that the spatial reference and pixels align with your satellite image
 
@@ -6,7 +6,7 @@ Add the DEM to your project in the same way as you added your satellite image. R
 
 ![wiki8](https://github.com/user-attachments/assets/57adb7b8-eb95-4cff-8d87-11d7a5a8b4d2)
 
-2. Here you can see that the DEM is in feet, the cell size is 9.8 meters and the projection is NAD 1983. This is a different cell size and projection than your Planet satellite image.
+2. **Here you can see that the DEM is in feet, the cell size is 9.8 meters and the projection is NAD 1983. **This is a different cell size and projection than your Planet satellite image.
 
 ![wiki9](https://github.com/user-attachments/assets/04b02e4a-4872-4a17-a054-7fdba8438770)
 

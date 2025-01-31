@@ -10,7 +10,7 @@ Add the DEM to your project in the same way as you added your satellite image. R
 
 ![wiki9](https://github.com/user-attachments/assets/04b02e4a-4872-4a17-a054-7fdba8438770)
 
-3. In analysis tab, select tools and type in resample, click on this tool. Your input raster is the DEM file, add in a name for your output (I recommends sitename_NAV88_WGS84.tif). In Output Cell Size use the drop down to select your Planet image this will resample the grid size to the same as your satellite image. Now click on the Environments tab in the tool.
+3.** In analysis tab, select tools and type in resample,** click on this tool. Your input raster is the DEM file, add in a name for your output (I recommends sitename_NAV88_WGS84.tif). In Output Cell Size use the drop down to select your Planet image this will resample the grid size to the same as your satellite image. Now click on the Environments tab in the tool.
 
 ![wiki10](https://github.com/user-attachments/assets/105aa366-1966-49d8-a825-2bac7526fab3)
 
@@ -20,4 +20,8 @@ In the Environments tab, use the dropdown to select your satellite image in the 
 
 Now click on run. 
 
-_If you need to you can now convert from feet to meters, by using raster calculator and putting in the conversion between feet and meters._
+4. **If you need to you can now convert from feet to meters.** Using raster calculator tool and convert from feet to meters.
+
+![Screenshot 2025-01-31 104035](https://github.com/user-attachments/assets/82e12e11-2cec-4c3b-9889-83274bc3136b)
+
+

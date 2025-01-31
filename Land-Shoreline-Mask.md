@@ -69,6 +69,10 @@ d. Select full for your side type.
 
 e. Save file as sitename_NAV88_polygon_land_buffer.shp
 
+f. You can see in this figure the difference between your 0 m landmask and the additional buffer distance. At this point you can see if you would like to redo with a difference buffer distance.
+
+![Screenshot 2025-01-31 104806](https://github.com/user-attachments/assets/1e40f46c-a368-4abd-9437-d117c2bf36be)
+
 
 **If you put in a negative number for your buffer then the buffer will be on the inside of your polygon instead of extending outwards. You may need to use this is you are working from a water mask instead of a land mask.**
 

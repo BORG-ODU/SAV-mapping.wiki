@@ -86,6 +86,8 @@ c. value field is gridcode **that is important**
 
 d. Cell size, select one of your satellite images **this is important otherwise it will create large pixels**
 
+e. Save file as sitename_NAV88_landmask.tif
+
 
 ![Screenshot 2025-01-29 102024](https://github.com/user-attachments/assets/7237ffa2-25e9-47c1-a406-5e5d262c76bb)
 

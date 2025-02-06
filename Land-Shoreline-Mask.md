@@ -12,7 +12,7 @@ Load the DEM file that has been reprojected to WGS84, converted to meters.
 
 a. Search for the reclassify tool in geoprocessing tool search bar. 
 
-b. Select your NAV88 DEM file, 
+b. Select your NAV88 DEM meters file, 
 
 c. The reclass field is "VALUE", 
 
